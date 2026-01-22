@@ -3,17 +3,20 @@ body{
     color: #82a5ca;
     text-align: center;
     background: whitesmoke;
-    font-family: 'orbitron', sans-serif;
+    font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+
 }
 
 .btn{
     padding: 6px 12px;
     background: white;
     border: none;
-    font-family: 'orbitron', sans-serif;
+    font-family: "Orbitron", sans-serif;
     color: #82a5ca;
     font-weight: 800px;
-
 }
 
 .underline{
